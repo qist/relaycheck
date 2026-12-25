@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/bluenviron/gortsplib/v4 v4.16.2
-	github.com/pion/rtp v1.8.21
+	github.com/pion/rtp v1.10.6
 	github.com/tidwall/gjson v1.22.0
 	golang.org/x/net v0.65.0
 	gopkg.in/yaml.v3 v3.0.1
